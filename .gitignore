@@ -18,4 +18,7 @@ npm-debug.log*
 *.tmp
 *.log
 
+# Ignore local env files
+assets/assets/.env
+
 # Keep everything else (this folder contains the static site build to deploy)
