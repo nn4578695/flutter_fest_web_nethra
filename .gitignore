@@ -1,0 +1,21 @@
+# Ignore source maps and debug symbols
+*.map
+*.symbols
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node modules / logs (if accidentally present)
+node_modules/
+npm-debug.log*
+
+# Editor/project files
+.vscode/
+.idea/
+
+# Common temporary files
+*.tmp
+*.log
+
+# Keep everything else (this folder contains the static site build to deploy)
